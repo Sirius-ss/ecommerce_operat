@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="862d0925-ddd1-431e-b4ad-ab874d8e07db" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/api/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/api/routes/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/api/routes/auth.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/api/routes/health.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/api/routes/model_settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/api/routes/products.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/api/routes/promotion_links.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/api/routes/stores.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/api/routes/users.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/api/routes/workspace.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/core/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/core/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/db/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/db/base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/db/session.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/schemas.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/ad_experiment_stats.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/ad_experiments.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/ad_recommendations.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/auth.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/bootstrap.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/competitor_monitor_scheduler.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/competitor_monitoring.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/creative_plans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/diagnosis.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/generated_assets.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/generation_jobs.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/image_generation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/inventory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/inventory_advice.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/link_extraction.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/llm.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/model_settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/performance_import.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/product_import.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/promotion_links.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/public_link_parse_tasks.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/review.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/sku_inventory_import.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/users.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/video_generation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/volcengine.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/services/workspaces.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/worker/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/worker/celery_app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/worker/generation_scheduler.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/app/worker/tasks.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/scripts/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/scripts/bootstrap_user.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/tests/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/tests/test_diagnosis.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/tests/test_generation_jobs.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/tests/test_llm.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/tests/test_model_settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/.dockerignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/eslint.config.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/next.config.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/postcss.config.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/public/file.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/public/globe.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/public/next.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/public/vercel.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/public/window.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/agent-runs/[runId]/review/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/agent-runs/[runId]/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/agent/approvals/[approvalId]/decision/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/agent/memories/create/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/agent/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/agent/tasks/[taskId]/cancel/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/agent/tasks/create/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/agent/workspaces/select/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/course-stage/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/favicon.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/globals.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/imports/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/imports/performance-records/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/imports/products/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/imports/sku-inventory/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/layout.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/login/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/login/submit/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/logout/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/ad-experiments/[experimentId]/status/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/ad-experiments/generate/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/ad-recommendations/[recommendationId]/confirmation/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/ad-recommendations/generate/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/agent-runs/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/assets/sync/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/competitor-monitors/[monitorId]/run/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/competitors/[competitorId]/monitor/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/competitors/create/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/competitors/import-url/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/creative-plans/[planId]/assets/update/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/creative-plans/[planId]/images/generate/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/creative-plans/[planId]/main-image/update/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/creative-plans/[planId]/status/update/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/creative-plans/[planId]/video-script/update/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/creative-plans/[planId]/videos/generate/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/creative-plans/main-images/generate/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/creative-plans/video-scripts/generate/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/diagnoses/[diagnosisId]/update/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/diagnoses/generate/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/generation-jobs/[jobId]/cancel/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/generation-jobs/[jobId]/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/generation-jobs/[jobId]/retry/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/performance-records/create/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/performance-records/import/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/platform-mappings/create/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/promotion-links/create/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/promotion-links/generate/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/review-reports/[reportId]/update/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/review-reports/generate/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/skus/[skuId]/inventory-movements/create/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/skus/[skuId]/inventory-movements/stocktake/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/skus/[skuId]/update/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/skus/create/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/[id]/update/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/products/create/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/settings/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/settings/test/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/settings/update/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/settings/users/create/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/stores/[id]/inventory-advice/generate/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/stores/[id]/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/stores/create/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/workspace/demo-data/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/workspace/templates/field-mapping/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/workspace/templates/performance-records/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/workspace/templates/products/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/app/workspace/templates/sku-inventory/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/agent-run-panel.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/agent-task-auto-refresh.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/competitor-create-form.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/competitor-url-import-form.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/creative-plan-status-actions.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/diagnosis-edit-form.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/generation-job-auto-refresh.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/inventory-advice-panel.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/main-image-plan-edit-form.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/performance-import-form.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/performance-record-form.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/platform-mapping-panel.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/product-create-form.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/product-edit-form.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/product-import-panel.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/review-report-edit-form.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/sku-inventory-forms.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/store-create-form.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/components/video-script-edit-form.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/lib/api.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/lib/session.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/src/types.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/tsconfig.json" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="3MgzyODhlrjnPnkLTq5Ye2E821A" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python tests.pytest for test_diagnosis.test_generate_product_diagnosis.executor": "Run",
+    "Python tests.pytest for test_generation_jobs.test_run_generation_job.executor": "Run",
+    "Python tests.pytest for test_llm.test_is_llm_configured_requires_three_fields.executor": "Run",
+    "Python.generation_jobs.executor": "Debug",
+    "Python.llm.executor": "Run",
+    "Python.main (1).executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.users.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/Win10_wss/PycharmProjects/ecommerce-operation-assistant/web",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "reference.settingsdialog.project.grazie",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Win10_wss\PycharmProjects\ecommerce-operation-assistant\web" />
+      <recent name="C:\Users\Win10_wss\PycharmProjects\ecommerce-operation-assistant\api" />
+      <recent name="C:\Users\Win10_wss\PycharmProjects\ecommerce-operation-assistant\api\app" />
+      <recent name="C:\Users\Win10_wss\PycharmProjects\ecommerce-operation-assistant\api\app\api" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python tests.pytest for test_generation_jobs.test_run_generation_job">
+    <configuration name="generation_jobs" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="ecommerce-operation-assistant" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/api/app/services" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/api/app/services/generation_jobs.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="llm" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="ecommerce-operation-assistant" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/api/app/services" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/api/app/services/llm.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for test_diagnosis.test_generate_product_diagnosis" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="ecommerce-operation-assistant" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/api/tests" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;test_diagnosis.test_generate_product_diagnosis&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for test_generation_jobs.test_run_generation_job" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="ecommerce-operation-assistant" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/api/tests" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;test_generation_jobs.test_run_generation_job&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for test_llm.test_is_llm_configured_requires_three_fields" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="ecommerce-operation-assistant" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/api/tests" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;test_llm.test_is_llm_configured_requires_three_fields&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python tests.pytest for test_generation_jobs.test_run_generation_job" />
+        <item itemvalue="Python.generation_jobs" />
+        <item itemvalue="Python tests.pytest for test_diagnosis.test_generate_product_diagnosis" />
+        <item itemvalue="Python tests.pytest for test_llm.test_is_llm_configured_requires_three_fields" />
+        <item itemvalue="Python.llm" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-PY-243.26574.109" />
+        <option value="bundled-python-sdk-63635adfcd5c-4df51de95216-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-243.26574.109" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="862d0925-ddd1-431e-b4ad-ab874d8e07db" name="Changes" comment="" />
+      <created>1795787254029</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795787254029</updated>
+      <workItem from="1795787255951" duration="21000" />
+      <workItem from="1795787278558" duration="2095000" />
+      <workItem from="1795825594870" duration="6154000" />
+      <workItem from="1795942965031" duration="8688000" />
+      <workItem from="1796034397556" duration="10846000" />
+      <workItem from="1796128764221" duration="3639000" />
+      <workItem from="1796201483446" duration="9128000" />
+      <workItem from="1796261216692" duration="11587000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/ecommerce_operation_assistant$pytest_for_test_llm_test_is_llm_configured_requires_three_fields.coverage" NAME="pytest for test_llm.test_is_llm_configured_requires_three_fields Coverage Results" MODIFIED="1796039753532" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/api/tests" />
+    <SUITE FILE_PATH="coverage/ecommerce_operation_assistant$main.coverage" NAME="main Coverage Results" MODIFIED="1795788831332" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/api/app" />
+    <SUITE FILE_PATH="coverage/ecommerce_operation_assistant$main__1_.coverage" NAME="main (1) Coverage Results" MODIFIED="1795788959435" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/api" />
+    <SUITE FILE_PATH="coverage/ecommerce_operation_assistant$users.coverage" NAME="users Coverage Results" MODIFIED="1795948444200" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/api/app/services" />
+    <SUITE FILE_PATH="coverage/ecommerce_operation_assistant$pytest_for_test_generation_jobs_test_run_generation_job.coverage" NAME="pytest for test_generation_jobs.test_run_generation_job Coverage Results" MODIFIED="1796269197618" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/api/tests" />
+    <SUITE FILE_PATH="coverage/ecommerce_operation_assistant$llm.coverage" NAME="llm Coverage Results" MODIFIED="1796039110038" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/api/app/services" />
+    <SUITE FILE_PATH="coverage/ecommerce_operation_assistant$pytest_for_test_diagnosis_test_generate_product_diagnosis.coverage" NAME="pytest for test_diagnosis.test_generate_product_diagnosis Coverage Results" MODIFIED="1796212747743" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/api/tests" />
+    <SUITE FILE_PATH="coverage/ecommerce_operation_assistant$generation_jobs.coverage" NAME="generation_jobs Coverage Results" MODIFIED="1796265217934" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/api/app/services" />
+  </component>
+</project>
