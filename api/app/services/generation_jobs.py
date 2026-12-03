@@ -8,7 +8,9 @@ from app.db.session import SessionLocal
 from app.models import CreativePlan, GenerationJob, GenerationJobEvent, GenerationJobKind, GenerationJobStatus
 from app.services.generated_assets import create_generated_asset
 from app.services.image_generation import generate_main_image_asset
+from app.services.image_generation_qwen import generate_main_image_asset as generate_qwen_main_image_asset
 from app.services.video_generation import generate_video_asset
+from app.services.video_generation_qwen import generate_video_asset as generate_qwen_video_asset
 
 
 # 默认最大尝试次数，包含第一次执行
@@ -226,12 +228,24 @@ def _mark_running(job: GenerationJob, worker_id: str) -> None:
 def _generate_asset(db: Session, job: GenerationJob, creative_plan: CreativePlan) -> dict:
     """按任务种类调用对应的媒体服务，并把结果写入方案内容与素材记录。"""
     if job.kind == GenerationJobKind.MAIN_IMAGE_ASSET:
-        asset = generate_main_image_asset(creative_plan)
+        provider = get_settings().image_jimeng_qwen_provider.strip().lower()
+        if provider == "jimeng":
+            asset = generate_main_image_asset(creative_plan)
+        elif provider == "qwen":
+            asset = generate_qwen_main_image_asset(creative_plan)
+        else:
+            raise ValueError(f"Unsupported IMAGE_JIMENG_QWEN_PROVIDER: {provider}")
         _append_generated_asset(creative_plan, "generated_images", asset)
         create_generated_asset(db, creative_plan, "image", asset, job.id)
         return asset
     if job.kind == GenerationJobKind.VIDEO_ASSET:
-        asset = generate_video_asset(creative_plan)
+        provider = get_settings().video_jimeng_qwen_provider.strip().lower()
+        if provider == "jimeng":
+            asset = generate_video_asset(creative_plan)
+        elif provider == "qwen":
+            asset = generate_qwen_video_asset(creative_plan)
+        else:
+            raise ValueError(f"Unsupported VIDEO_JIMENG_QWEN_PROVIDER: {provider}")
         _append_generated_asset(creative_plan, "generated_videos", asset)
         create_generated_asset(db, creative_plan, "video", asset, job.id)
         return asset
